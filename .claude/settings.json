@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": ".claude/hooks/check-meta-comments.sh",
+            "if": "Bash(git commit*)",
+            "timeout": 15,
+            "statusMessage": "Scanning the staged diff for audit, plan and review references in comments..."
+          }
+        ]
+      }
+    ]
+  }
+}

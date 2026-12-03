@@ -1,0 +1,95 @@
+apps/api/src/libs/head.ts:1: [process-note] // HEAD's version of the lockfile pins the parser.
+apps/api/src/libs/head.ts:2: [process-note] // HEAD’s statements are copied unchanged.
+apps/api/src/libs/head.ts:3: [process-note]  * as of HEAD the pair is write-only.
+apps/api/src/libs/head.ts:4: [process-note] // values and key order identical to HEAD.
+apps/api/src/libs/head.ts:5: [process-note] // byte-identical to HEAD.
+apps/api/src/libs/head.ts:6: [process-note] // the output is the same as HEAD.
+apps/api/src/libs/head.ts:7: [process-note] // plants legacy rows exactly as HEAD wrote them.
+apps/api/src/libs/head.ts:8: [process-note] // the shape HEAD wrote to the column.
+apps/api/src/libs/head.ts:9: [process-note] // HEAD writes the pair on every sign-in.
+apps/api/src/libs/head.ts:10: [process-note] // HEAD had no index on this column.
+apps/api/src/libs/head.ts:11: [process-note] // HEAD did not check the flag.
+apps/api/src/libs/head.ts:12: [process-note] // HEAD sent two requests per row.
+apps/api/src/libs/head.ts:13: [process-note] // HEAD read the column twice.
+apps/api/src/libs/head.ts:14: [process-note] // the HEAD text of the error.
+apps/api/src/libs/head.ts:15: [process-note] // the HEAD predicate, recorded on this fixture.
+apps/pulse/scripts/headTest.mjs:16: [process-note] run('values match the HEAD shape', () => {
+packages/core/src/scripts/pricingTest.ts:1: [task-id]   console.log('3. Defaults (task B4 refresh):');
+packages/core/src/scripts/pricingTest.ts:3: [task-id]   assert.equal(got, want, 'resumes every row after wave 2');
+packages/core/src/libs/pricing.ts:5: [task-id]   console.log('migrated rows (task B4)');
+apps/api/src/middleware/limits.ts:1: [process-note]  * It does NOT make it impossible, and this comment used to claim it did.
+apps/api/src/middleware/limits.ts:3: [process-note] // a completed row with no thread sends exactly as before.
+apps/api/src/middleware/limits.ts:4: [process-note] // a completed archived row restores as before
+apps/api/src/middleware/limits.ts:9: [process-note] // it used to claim the opposite.
+apps/api/src/routes/identities.ts:1: [decision-id]       'Identity unlinked by a platform administrator (D13)',
+apps/api/src/routes/identities.ts:2: [finding-id]       problems.push('contact banner rendered after a successful check (AM-1)');
+apps/api/src/routes/identities.ts:3: [finding-id]       label: 'the moved-status info toast and a reload (J-2)',
+apps/api/src/routes/identities.ts:5: [decision-id]       label: 'no license line (D-7)',
+apps/api/src/routes/identities.ts:6: [finding-id] // M-2: the same guard for email.
+apps/api/src/routes/identities.ts:8: [finding-id]       label: 'the toast on the list, no window (J-1)',
+apps/api/src/routes/identities.ts:9: [finding-id]         // J-1: leave inside the app while the POST is held.
+apps/api/src/routes/identities.ts:11: [decision-id]  * `loaded` exists for one reason (D14.2). A
+apps/api/src/routes/identities.ts:12: [decision-id] // Background credential email (D7 — "emailed by a background job")
+apps/api/src/routes/identities.ts:13: [decision-id]   section('9. Billing hold (D3: past_due deny under enforce)');
+apps/pulse/scripts/uiRuntimeCheck.mjs:2: [finding-id]       if (bad) problems.push('contact banner rendered (AM-1)');
+apps/api/src/libs/plain.ts:6: [plan-doc] // See docs/plans/ for the rollout.
+apps/api/src/libs/plain.ts:7: [doc-section] // The window comes from spec §6.8.
+apps/api/src/libs/plain.ts:8: [review-ref] // Fable wrote this helper.
+apps/api/src/libs/plain.ts:9: [plan-doc] // The rollout lives in ROLLOUT-NOTES.md.
+apps/api/src/libs/plain.ts:10: [plan-doc] // Steps are in design.md next to this file.
+apps/api/src/libs/plain.ts:11: [review-ref] // Re-review the tenant assertion after edits.
+apps/api/src/libs/plain.ts:12: [task-id] // after round 2 the counts settle.
+apps/api/src/libs/ids.ts:1: [plan-doc] // Matrix from X2.spec (the suite list).
+apps/api/src/libs/ids.ts:2: [doc-section] // Window sizes follow the design spec §.
+apps/api/src/libs/ids.ts:3: [doc-section] // Answered in program 5 question 8.
+apps/api/src/libs/ids.ts:4: [doc-section] // See section §C of the notes.
+apps/api/src/libs/ids.ts:5: [doc-section] // Totals as in §4.
+apps/api/src/libs/ids.ts:6: [audit-ref] // Covered by the landing audit.
+apps/api/src/libs/ids.ts:7: [audit-ref] // Raised in audit 2026-10.
+apps/api/src/libs/ids.ts:8: [audit-ref] // Found by security run-1.
+apps/api/src/libs/ids.ts:9: [audit-ref] // Rate limit (audit) for logins.
+apps/api/src/libs/ids.ts:10: [finding-ref] // Closes the verifier findings on retries.
+apps/api/src/libs/ids.ts:11: [finding-ref] // Addresses findings 3 and 4.
+apps/api/src/libs/ids.ts:12: [finding-id] // Guard from FB-11.
+apps/api/src/libs/ids.ts:13: [finding-id] // Covers F-01.
+apps/api/src/libs/ids.ts:14: [finding-id] // Covers CR-12.
+apps/api/src/libs/ids.ts:15: [finding-id] // Covers R1-A-API-4.
+apps/api/src/libs/ids.ts:16: [finding-id] const ref = 'E-CLIENT-H-3';
+apps/api/src/libs/ids.ts:17: [finding-id] // Covers J-ADV3.
+apps/api/src/libs/ids.ts:18: [decision-id] // Follows decision D4.
+apps/api/src/libs/ids.ts:19: [task-id] // Shapes from the A6 spec.
+apps/api/src/libs/ids.ts:20: [task-id] // Added in batch J.
+apps/api/src/libs/ids.ts:21: [task-id] // Schedules the start time (request 18).
+apps/api/src/libs/ids.ts:22: [task-id] const why = 'request 18, phase 2';
+apps/api/src/libs/ids.ts:24: [task-id] // Ships in Stage B.
+apps/api/src/libs/ids.ts:25: [task-id] // Done in rollout phase 2.
+apps/api/src/libs/ids.ts:26: [process-note] // Thresholds per the plan.
+apps/api/src/libs/ids.ts:27: [process-note] // See the master plan.
+apps/api/src/libs/ids.ts:28: [process-note] // Hidden per the owner's request.
+apps/api/src/libs/ids.ts:29: [process-note] // Approved by the product owner.
+apps/api/src/libs/ids.ts:30: [process-note] // RED before the change, GREEN after.
+apps/api/src/libs/ids.ts:31: [process-note] // Tracked in PR #12.
+apps/api/src/libs/ids.ts:32: [process-note] // Same totals as before the fix.
+apps/api/src/libs/ids.ts:33: [commit-hash] // Restored in commit eea5f0a.
+apps/api/src/libs/ids.ts:34: [commit-hash]   introducedBy: 'commit eea5f0a',
+apps/api/src/libs/ids.ts:35: [task-id]   introducedBy: 'task A5, launch request 23 Phase 0',
+apps/pulse/src/styles/demo.css:3: [task-id]    Ships in Stage B.
+apps/pulse/src/styles/demo.css:5: [task-id] .chip { color: red; } /* Stage B */
+apps/pulse-landing/public/demo.html:2: [task-id]      shipped in Stage B. -->
+apps/api/src/libs/probe.ts:7: [decision-id] // Background credential email (D7 – emailed by a background job)
+apps/api/src/libs/probe.ts:8: [decision-id] // Runs the same (D9 look-ahead) as the policy write.
+apps/api/src/libs/probe.ts:9: [task-id] // Added for request 23.
+apps/api/src/libs/probe.ts:10: [task-id] const r = 'see request 13';
+apps/api/src/libs/probe.ts:11: [task-id] const r = "see request 13";
+apps/api/src/libs/probe.ts:12: [task-id] const r = `see request 13`;
+apps/api/src/libs/probe.ts:13: [task-id] /* request 18 */
+apps/pulse-landing/public/probe.html:14: [task-id] <!-- request 18 -->
+apps/api/src/libs/probe.ts:15: [task-id] // Covers request 13/14.
+apps/api/src/libs/alts.ts:1: [finding-id] // Covers F-A1.
+apps/api/src/libs/alts.ts:2: [finding-id] // Covers WS-B.
+apps/api/src/libs/alts.ts:3: [review-ref] // Checked in smoke X2.
+apps/api/src/libs/alts.ts:4: [review-ref] // Tightened in a fix pass.
+apps/api/src/libs/alts.ts:5: [decision-id] // Follows D4/D5.
+apps/api/src/libs/alts.ts:6: [process-note] // Hidden from tenants (owner, 2026-11-06).
+apps/api/src/libs/alts.ts:7: [process-note] // Context: https://github.com/o/r/pull/1
+apps/api/src/scripts/fixRound2Test.ts:0: [filename] fixRound2Test.ts

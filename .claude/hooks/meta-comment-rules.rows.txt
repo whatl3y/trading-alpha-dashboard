@@ -1,0 +1,162 @@
+apps/api/src/libs/head.ts:1:// HEAD's version of the lockfile pins the parser.
+apps/api/src/libs/head.ts:2:// HEAD’s statements are copied unchanged.
+apps/api/src/libs/head.ts:3: * as of HEAD the pair is write-only.
+apps/api/src/libs/head.ts:4:// values and key order identical to HEAD.
+apps/api/src/libs/head.ts:5:// byte-identical to HEAD.
+apps/api/src/libs/head.ts:6:// the output is the same as HEAD.
+apps/api/src/libs/head.ts:7:// plants legacy rows exactly as HEAD wrote them.
+apps/api/src/libs/head.ts:8:// the shape HEAD wrote to the column.
+apps/api/src/libs/head.ts:9:// HEAD writes the pair on every sign-in.
+apps/api/src/libs/head.ts:10:// HEAD had no index on this column.
+apps/api/src/libs/head.ts:11:// HEAD did not check the flag.
+apps/api/src/libs/head.ts:12:// HEAD sent two requests per row.
+apps/api/src/libs/head.ts:13:// HEAD read the column twice.
+apps/api/src/libs/head.ts:14:// the HEAD text of the error.
+apps/api/src/libs/head.ts:15:// the HEAD predicate, recorded on this fixture.
+apps/pulse/scripts/headTest.mjs:16:run('values match the HEAD shape', () => {
+apps/api/src/libs/head.ts:17:const note = 'as of HEAD';
+apps/api/src/libs/head.ts:18:// Express answers HEAD's request with headers only.
+apps/api/src/libs/head.ts:19:// A HEAD request carries no body, so GET/HEAD/OPTIONS skip the origin check.
+apps/api/src/libs/head.ts:20:// HEAD’s response has no body.
+apps/api/src/libs/head.ts:21:// the object store returns HEAD's SHA in a header.
+deploy/release.sh:1:TREE_SHA="$(git -C "$PROJECT_DIR" rev-parse --short HEAD 2>/dev/null || echo unknown)"
+deploy/release.sh:2:# Compare the working tree against HEAD's tree before the build.
+deploy/release.sh:3:echo "Deploying HEAD's commit $TREE_SHA"
+deploy/release.sh:4:git log -1 --format=%H HEAD version.txt
+deploy/release.sh:5:git show HEAD:package.json > "$TMP/package.json"
+deploy/release.sh:6:git diff --quiet HEAD -- . || echo "the tree has uncommitted changes"
+packages/core/src/scripts/pricingTest.ts:1:  console.log('3. Defaults (task B4 refresh):');
+packages/core/src/scripts/pricingTest.ts:2:  console.log('3. Defaults:');
+packages/core/src/scripts/pricingTest.ts:3:  assert.equal(got, want, 'resumes every row after wave 2');
+packages/core/src/scripts/pricingTest.ts:4:  assert(got === want, 'every row resumes');
+packages/core/src/libs/pricing.ts:5:  console.log('migrated rows (task B4)');
+apps/api/src/middleware/limits.ts:1: * It does NOT make it impossible, and this comment used to claim it did.
+apps/api/src/middleware/limits.ts:2:// the confirm used to claim a refund.
+apps/api/src/middleware/limits.ts:3:// a completed row with no thread sends exactly as before.
+apps/api/src/middleware/limits.ts:4:// a completed archived row restores as before
+apps/api/src/middleware/limits.ts:5:// the inbound still goes to the live row, as before the Reopen.
+apps/api/src/middleware/limits.ts:6:// The key used to sign tokens rotates daily.
+apps/api/src/middleware/limits.ts:7:// a value that can be used to drive the scheduler.
+apps/api/src/middleware/limits.ts:8:// events such as before-send hooks run first.
+apps/api/src/middleware/limits.ts:9:// it used to claim the opposite.
+apps/api/src/middleware/limits.ts:10:// the lease token used to claim the job is single-use.
+apps/api/src/routes/identities.ts:1:      'Identity unlinked by a platform administrator (D13)',
+apps/api/src/routes/identities.ts:2:      problems.push('contact banner rendered after a successful check (AM-1)');
+apps/api/src/routes/identities.ts:3:      label: 'the moved-status info toast and a reload (J-2)',
+apps/api/src/routes/identities.ts:4:      const visa = 'J-1 waiver';
+apps/api/src/routes/identities.ts:5:      label: 'no license line (D-7)',
+apps/api/src/routes/identities.ts:6:// M-2: the same guard for email.
+apps/api/src/routes/identities.ts:7:const level = 'M-2';
+apps/api/src/routes/identities.ts:8:      label: 'the toast on the list, no window (J-1)',
+apps/api/src/routes/identities.ts:9:        // J-1: leave inside the app while the POST is held.
+apps/api/src/routes/identities.ts:10:const visas = 'J-1|H-1B';
+apps/api/src/routes/identities.ts:11: * `loaded` exists for one reason (D14.2). A
+apps/api/src/routes/identities.ts:12:// Background credential email (D7 — "emailed by a background job")
+apps/api/src/routes/identities.ts:13:  section('9. Billing hold (D3: past_due deny under enforce)');
+apps/api/src/routes/identities.ts:14:const total = f(D1);
+apps/pulse/scripts/uiRuntimeCheck.mjs:1:  state.step = 'F-21.18';
+apps/pulse/scripts/uiRuntimeCheck.mjs:2:      if (bad) problems.push('contact banner rendered (AM-1)');
+apps/api/src/libs/plain.ts:1:// Retry once on a 409 so a concurrent writer cannot charge the turn twice.
+apps/pulse/src/styles/plain.css:2:/* Touch: the two built-in controls reach 44px. */
+packages/core/src/database/plain.sql:3:-- one row per (thread, provider)
+apps/api/src/libs/plain.ts:4:// The policy lives in docs/reference/CODE-COMMENTS.md.
+apps/api/src/libs/plain.ts:5:// Freshness follows RFC 9111 §3.5.
+apps/api/src/libs/plain.ts:6:// See docs/plans/ for the rollout.
+apps/api/src/libs/plain.ts:7:// The window comes from spec §6.8.
+apps/api/src/libs/plain.ts:8:// Fable wrote this helper.
+apps/api/src/libs/plain.ts:9:// The rollout lives in ROLLOUT-NOTES.md.
+apps/api/src/libs/plain.ts:10:// Steps are in design.md next to this file.
+apps/api/src/libs/plain.ts:11:// Re-review the tenant assertion after edits.
+apps/api/src/libs/plain.ts:12:// after round 2 the counts settle.
+apps/api/src/libs/ids.ts:1:// Matrix from X2.spec (the suite list).
+apps/api/src/libs/ids.ts:2:// Window sizes follow the design spec §.
+apps/api/src/libs/ids.ts:3:// Answered in program 5 question 8.
+apps/api/src/libs/ids.ts:4:// See section §C of the notes.
+apps/api/src/libs/ids.ts:5:// Totals as in §4.
+apps/api/src/libs/ids.ts:6:// Covered by the landing audit.
+apps/api/src/libs/ids.ts:7:// Raised in audit 2026-10.
+apps/api/src/libs/ids.ts:8:// Found by security run-1.
+apps/api/src/libs/ids.ts:9:// Rate limit (audit) for logins.
+apps/api/src/libs/ids.ts:10:// Closes the verifier findings on retries.
+apps/api/src/libs/ids.ts:11:// Addresses findings 3 and 4.
+apps/api/src/libs/ids.ts:12:// Guard from FB-11.
+apps/api/src/libs/ids.ts:13:// Covers F-01.
+apps/api/src/libs/ids.ts:14:// Covers CR-12.
+apps/api/src/libs/ids.ts:15:// Covers R1-A-API-4.
+apps/api/src/libs/ids.ts:16:const ref = 'E-CLIENT-H-3';
+apps/api/src/libs/ids.ts:17:// Covers J-ADV3.
+apps/api/src/libs/ids.ts:18:// Follows decision D4.
+apps/api/src/libs/ids.ts:19:// Shapes from the A6 spec.
+apps/api/src/libs/ids.ts:20:// Added in batch J.
+apps/api/src/libs/ids.ts:21:// Schedules the start time (request 18).
+apps/api/src/libs/ids.ts:22:const why = 'request 18, phase 2';
+apps/api/src/libs/ids.ts:23:const limit = 'allow requests 10 times per minute';
+apps/api/src/libs/ids.ts:24:// Ships in Stage B.
+apps/api/src/libs/ids.ts:25:// Done in rollout phase 2.
+apps/api/src/libs/ids.ts:26:// Thresholds per the plan.
+apps/api/src/libs/ids.ts:27:// See the master plan.
+apps/api/src/libs/ids.ts:28:// Hidden per the owner's request.
+apps/api/src/libs/ids.ts:29:// Approved by the product owner.
+apps/api/src/libs/ids.ts:30:// RED before the change, GREEN after.
+apps/api/src/libs/ids.ts:31:// Tracked in PR #12.
+apps/api/src/libs/ids.ts:32:// Same totals as before the fix.
+apps/api/src/libs/ids.ts:33:// Restored in commit eea5f0a.
+apps/api/src/libs/ids.ts:34:  introducedBy: 'commit eea5f0a',
+apps/api/src/libs/ids.ts:35:  introducedBy: 'task A5, launch request 23 Phase 0',
+apps/api/src/libs/ids.ts:36:  await trx.commit();
+apps/api/src/libs/ids.ts:37:// commit the transaction before replying.
+apps/pulse/src/styles/demo.css:1:/* ------------------------------------------------------------------
+apps/pulse/src/styles/demo.css:2:   Schedule chip beside the status badge.
+apps/pulse/src/styles/demo.css:3:   Ships in Stage B.
+apps/pulse/src/styles/demo.css:4:   ------------------------------------------------------------------ */
+apps/pulse/src/styles/demo.css:5:.chip { color: red; } /* Stage B */
+apps/pulse/src/styles/demo.css:6:.chip-label::after { content: 'Stage B'; }
+apps/pulse-landing/public/demo.html:1:<!-- Feature band: light screenshots
+apps/pulse-landing/public/demo.html:2:     shipped in Stage B. -->
+apps/pulse-landing/public/demo.html:3:<p>Stage B starts here.</p>
+apps/api/src/libs/glob.ts:1:const pattern = 'dist/*';
+apps/api/src/libs/glob.ts:2:const label = 'Stage B';
+apps/api/src/libs/glob.ts:3:const trimmed = path.replace(/\/*$/, '/');
+apps/api/src/libs/glob.ts:4:const stage = 'Stage B';
+apps/api/src/libs/glob.ts:5:const x = 1; // see /* below
+apps/api/src/libs/glob.ts:6:const y = 'Stage B';
+apps/api/src/libs/gap.ts:1:/* an opener whose close is not among the rows
+apps/api/src/libs/other.ts:2:const stage = 'Stage B';
+apps/api/src/libs/gap.ts:5:const stage = 'Stage B';
+deploy/glob.yml:1:  - run: ls dist/*
+deploy/glob.yml:2:    name: Stage B
+apps/pulse/src/styles/quote.css:1:.crumb::before { content: '/*'; }
+apps/pulse/src/styles/quote.css:2:   Ships in Stage B.
+apps/pulse-landing/public/quote.html:1:<a href="/*">all pages</a>
+apps/pulse-landing/public/quote.html:2:Ships in Stage B.
+packages/core/src/database/quote.sql:1:SELECT 1; -- /*
+packages/core/src/database/quote.sql:2:SELECT 'Ships in Stage B';
+apps/api/src/libs/reset.ts:1:/* an opener whose close is not among the rows
+apps/api/src/libs/reset.ts:0:filename
+apps/api/src/libs/reset.ts:2:const stage = 'Stage B';
+apps/api/src/libs/escape.ts:1:const s = 'it\'s /*';
+apps/api/src/libs/escape.ts:2:const stage = 'Stage B';
+apps/api/src/libs/probe.ts:1:if (D1 > 0) return;
+apps/api/src/libs/probe.ts:2:const area = (D1 * D2);
+apps/api/src/libs/probe.ts:3:const n = (D1 as number);
+apps/api/src/libs/probe.ts:4:const msg = 'Too many requests 30/min';
+apps/api/src/libs/probe.ts:5:const label = 'Visa sponsorship (H-1B, J-1)';
+apps/api/src/libs/probe.ts:6:// the batch commits 1000000 rows
+apps/api/src/libs/probe.ts:7:// Background credential email (D7 – emailed by a background job)
+apps/api/src/libs/probe.ts:8:// Runs the same (D9 look-ahead) as the policy write.
+apps/api/src/libs/probe.ts:9:// Added for request 23.
+apps/api/src/libs/probe.ts:10:const r = 'see request 13';
+apps/api/src/libs/probe.ts:11:const r = "see request 13";
+apps/api/src/libs/probe.ts:12:const r = `see request 13`;
+apps/api/src/libs/probe.ts:13:/* request 18 */
+apps/pulse-landing/public/probe.html:14:<!-- request 18 -->
+apps/api/src/libs/probe.ts:15:// Covers request 13/14.
+apps/api/src/libs/alts.ts:1:// Covers F-A1.
+apps/api/src/libs/alts.ts:2:// Covers WS-B.
+apps/api/src/libs/alts.ts:3:// Checked in smoke X2.
+apps/api/src/libs/alts.ts:4:// Tightened in a fix pass.
+apps/api/src/libs/alts.ts:5:// Follows D4/D5.
+apps/api/src/libs/alts.ts:6:// Hidden from tenants (owner, 2026-11-06).
+apps/api/src/libs/alts.ts:7:// Context: https://github.com/o/r/pull/1
+apps/api/src/scripts/fixRound2Test.ts:0:filename
+apps/api/src/scripts/identityUnlinkTest.ts:0:filename
