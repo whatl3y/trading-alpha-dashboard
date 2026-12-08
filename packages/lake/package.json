@@ -1,0 +1,25 @@
+{
+  "name": "@exposure/lake",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./lighter-genesis": "./src/lighter-genesis.ts",
+    "./hl-profit": "./src/hl-profit.ts",
+    "./lighter-history": "./src/lighter-history.ts",
+    "./hl-profit-validation": "./src/hl-profit-validation.ts",
+    "./activity": "./src/activity.ts",
+    "./hl-activity-day": "./src/hl-activity-day.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "node --import tsx --test src/*.test.ts"
+  },
+  "dependencies": {
+    "@duckdb/node-api": "2.0.1-r.1",
+    "decimal.js": "^10.6.0",
+    "@exposure/core": "workspace:*",
+    "@exposure/analytics": "workspace:*",
+    "@aws-sdk/client-s3": "^3.900.0"
+  }
+}

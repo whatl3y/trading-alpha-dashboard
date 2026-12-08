@@ -1,0 +1,16 @@
+{
+  "name": "@exposure/analytics",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "exports": "./src/index.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "node --import tsx --test src/*.test.ts"
+  },
+  "dependencies": {
+    "@exposure/core": "workspace:*",
+    "decimal.js": "^10.6.0"
+  }
+}

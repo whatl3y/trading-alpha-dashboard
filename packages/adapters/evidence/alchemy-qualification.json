@@ -1,0 +1,56 @@
+{
+  "at": "2026-12-07T19:40:22.421Z",
+  "chain": 999,
+  "registry": [
+    {
+      "dex": "native",
+      "markets": 235
+    },
+    {
+      "dex": "xyz",
+      "markets": 153
+    },
+    {
+      "dex": "flx",
+      "markets": 16
+    },
+    {
+      "dex": "vntl",
+      "markets": 15
+    },
+    {
+      "dex": "hyna",
+      "markets": 25
+    },
+    {
+      "dex": "km",
+      "markets": 23
+    },
+    {
+      "dex": "abcd",
+      "markets": 1
+    },
+    {
+      "dex": "cash",
+      "markets": 17
+    },
+    {
+      "dex": "para",
+      "markets": 41
+    },
+    {
+      "dex": "mkts",
+      "markets": 24
+    },
+    {
+      "dex": "io",
+      "markets": 27
+    }
+  ],
+  "marks": "Alchemy returned HTTP 422",
+  "stream": "Alchemy WebSocket handshake returned HTTP 403",
+  "coins": [
+    "BTC"
+  ],
+  "populationCensus": "not demonstrated"
+}

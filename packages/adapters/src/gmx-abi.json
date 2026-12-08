@@ -1,0 +1,5 @@
+[
+  "function getBytes32Count(bytes32 setKey) view returns (uint256)",
+  "function getBytes32ValuesAt(bytes32 setKey, uint256 start, uint256 end) view returns (bytes32[])",
+  "function getPosition(address dataStore, bytes32 key) view returns (((address account, address market, address collateralToken) addresses, (uint256 sizeInUsd, uint256 sizeInTokens, uint256 collateralAmount, int256 pendingImpactAmount, int256 realizedUncappedPnlUsd, int256 realizedPnlUsd, uint256 cappedPnlPoolTokenAmount, uint256 borrowingFactor, uint256 fundingFeeAmountPerSize, uint256 longTokenClaimableFundingAmountPerSize, uint256 shortTokenClaimableFundingAmountPerSize, uint256 increasedAtTime, uint256 decreasedAtTime, int256 cappedPnlReferencePoolPnlUsd, uint256 cappedPnlAllowancePerPrice) numbers, (bool isLong) flags))"
+]

@@ -1,0 +1,245 @@
+{
+  "snapshot": "hl-observed-c8718528b7cab6b4bc81e059d91b71fc83c62f6b92bf0223feb1f53140da28fa",
+  "published": true,
+  "wallets": 121226,
+  "positions": 42029,
+  "unresolvedAccounts": 6468,
+  "window": {
+    "from": "2025-09-28T00:00:00.000Z",
+    "until": "2025-10-28T00:00:00.000Z",
+    "markets": [
+      "BTC",
+      "ETH"
+    ],
+    "missingHours": 0,
+    "completePartitions": true,
+    "accountMarketRows": 166085,
+    "traders": 121226,
+    "unresolvedAccountMarkets": 6811,
+    "tradingAccountMarkets": 160218,
+    "reducingOrderMarketCount": 11417325,
+    "accountDigest": "c0c44eb08290ce0d5f46bb02faac052fa796ecd7b2eb9c5516257fa477406234",
+    "partitionDigest": "01ab4fcc7d3f99c62b30b23c90765958a5230fd529b64f4e58973025aac78273"
+  },
+  "activity": {
+    "snapshot": "hl-activity-c790398d02e5be0f2f06e257af4b8935b62e9110068ce10a2b870c15173f7334",
+    "parent": "hl-observed-c8718528b7cab6b4bc81e059d91b71fc83c62f6b92bf0223feb1f53140da28fa",
+    "published": true,
+    "days": 30,
+    "fills": 43151604,
+    "funding": 26232962,
+    "bytes": 1528390349,
+    "daily": [
+      {
+        "from": "2025-09-28T00:00:00.000Z",
+        "sha256": "bf5b052c6e52b1b457e66e36ae94aca7ca5bdd03d1f4e39f8409823ef788d39f",
+        "ledgerSha256": "969891f874fee798e3791ac1af1f1374bc846da4e9bee6e6ee02f9b06d9a02cd",
+        "fills": 531956,
+        "funding": 866946
+      },
+      {
+        "from": "2025-09-29T00:00:00.000Z",
+        "sha256": "52142570735befd5786af070b549fa7ce78195b06adf0d37b8e60ab66525a2af",
+        "ledgerSha256": "708f3a53101e4ba88c69ad419c0f9abb8096ac1f78c9ce15f26c3fc1bf63cc06",
+        "fills": 859640,
+        "funding": 853056
+      },
+      {
+        "from": "2025-09-30T00:00:00.000Z",
+        "sha256": "ec53f6625bf52333198f2a4a50992d7bb86c612bed82fd41dfbef751ac3c02b3",
+        "ledgerSha256": "d34abd708fce2ac974000616df11a3205307c984170cb368c1d206251b3c2c12",
+        "fills": 924364,
+        "funding": 854068
+      },
+      {
+        "from": "2025-10-01T00:00:00.000Z",
+        "sha256": "7ea5851eb7afbec14fdb45afa456b886188cfdbf4151478856a05abac604f0b8",
+        "ledgerSha256": "a9c68bf3b16f3dfbda6ba64f4199f72ed9c29b77db8239748ba07b2deae4cbb8",
+        "fills": 1086656,
+        "funding": 848942
+      },
+      {
+        "from": "2025-10-02T00:00:00.000Z",
+        "sha256": "212e3dbb662ef0377b423fa632f01e5387e55a306866fcb635731210f60f0cb0",
+        "ledgerSha256": "48184a5b2ff15e841c1f85ef2c6f5dce5c2813e28465213ef0742e241d2a0695",
+        "fills": 1305232,
+        "funding": 851381
+      },
+      {
+        "from": "2025-10-03T00:00:00.000Z",
+        "sha256": "bcc1947b9a1df029433f588a12df8243fc30f932470638cb9bafa82d557208cc",
+        "ledgerSha256": "178dab7e530f13c2475c0b2839da8344485560731b7097bbdba85839d266094a",
+        "fills": 1203256,
+        "funding": 855419
+      },
+      {
+        "from": "2025-10-04T00:00:00.000Z",
+        "sha256": "5caf230da92bbeb1c353b7664a6571784e1c724b3e3717db80a7e6b6efb17e7b",
+        "ledgerSha256": "c6b3049232e5beae0e551b1be6ac5f914b18e1cd19fb85a9543c83322271dbde",
+        "fills": 586656,
+        "funding": 866047
+      },
+      {
+        "from": "2025-10-05T00:00:00.000Z",
+        "sha256": "a64052c07598ae1bfa92de1f2391733093302b04870f93c5d921502c4618d87b",
+        "ledgerSha256": "4f6982ce63ef95e4b2d532731d63d3876eed8c51a9eab7893fac40d851958ded",
+        "fills": 1197712,
+        "funding": 869114
+      },
+      {
+        "from": "2025-10-06T00:00:00.000Z",
+        "sha256": "2b31ebcddd0109f14388918fb58d1a4f7f1f19696425dff5474e3cba79a33cf6",
+        "ledgerSha256": "d0a1676a0b2e7da403361eebd4b7def86cd61f88110a7a2882e476ab96542a5a",
+        "fills": 1259190,
+        "funding": 895994
+      },
+      {
+        "from": "2025-10-07T00:00:00.000Z",
+        "sha256": "c1cda3d11f4bb3c0fb39e58eba71dce2bdc56360c8a57f11e01047d6dd3797c1",
+        "ledgerSha256": "dcbfdaf98cb1a2c03e3d43bbd3a90f209824fa851ba76bbaa0178a5473b1f380",
+        "fills": 1552800,
+        "funding": 895829
+      },
+      {
+        "from": "2025-10-08T00:00:00.000Z",
+        "sha256": "56d21cb45e45a5388dd6a69ee22accf25bc5aed8f334e421b9ebed4843ca9930",
+        "ledgerSha256": "dfbe45435f249b1a08db76fa809cee315167c63c0f29320497b22076b0e3d188",
+        "fills": 1197790,
+        "funding": 905039
+      },
+      {
+        "from": "2025-10-09T00:00:00.000Z",
+        "sha256": "2ba38c890b6c0b8bed3bdfcca090f2575f8b2e547bca52154aabc6d899ea4942",
+        "ledgerSha256": "8582a41fc8de6a8f7444cdd71bf140bf735dcf32a107b4d0f86365f088d37d81",
+        "fills": 1515886,
+        "funding": 896743
+      },
+      {
+        "from": "2025-10-10T00:00:00.000Z",
+        "sha256": "b2b97b964f88b818d34d2a7a9d9ceee31aa07a479cc853606a3c89e1c3a650d8",
+        "ledgerSha256": "5d21f0a98ac55c2a78cc801921e4c8526bec885c310d9ddea02b18552223a63b",
+        "fills": 3387514,
+        "funding": 875099
+      },
+      {
+        "from": "2025-10-11T00:00:00.000Z",
+        "sha256": "501be902235a240e076310c7ab10e4fd53fc28b22b0a2b41cc9db6bddd052fca",
+        "ledgerSha256": "a6e79ae7ddf88a2a9dbcf0730c835c6ecd9f6ef0d88332cee24bca0e92af1390",
+        "fills": 1637898,
+        "funding": 678341
+      },
+      {
+        "from": "2025-10-12T00:00:00.000Z",
+        "sha256": "425cc8eda076a7b7f4e3242eea22f142bf92fdf42d3c400bb294d0f56e416016",
+        "ledgerSha256": "22fdedc280fe73b5475ba91f2aef09645a166c1ce154d55049cc7076c1fc30e3",
+        "fills": 1784656,
+        "funding": 719768
+      },
+      {
+        "from": "2025-10-13T00:00:00.000Z",
+        "sha256": "a86af98feebcde0960e8cd9f6bf57f93229e4b392ea663ba344db6403c593f6c",
+        "ledgerSha256": "1de984d14e40d9a0c97d0a15a6f62ddc3b41bf971b63f4854a9018d72cf07a25",
+        "fills": 1614898,
+        "funding": 783036
+      },
+      {
+        "from": "2025-10-14T00:00:00.000Z",
+        "sha256": "dfb9043d0866643e6a7b76a11abe20d69f60e1eabea82e4ef027e221d0d27b85",
+        "ledgerSha256": "b77232884605aa235b8f7ceaa53d06b0d197f98d25354102360384baab40c35c",
+        "fills": 2439382,
+        "funding": 801001
+      },
+      {
+        "from": "2025-10-15T00:00:00.000Z",
+        "sha256": "acdccca6e63a7d0f7894448add05a6749b3b5b2a82c0d2ba3e4f5a037c80cd9d",
+        "ledgerSha256": "77a75206537c7a7e134da0e02218c90562e0b3672f5537245fb3c5ce21bab895",
+        "fills": 1692738,
+        "funding": 827511
+      },
+      {
+        "from": "2025-10-16T00:00:00.000Z",
+        "sha256": "6c3206de79777052810717c38f175fe8fc9d56d6b12d016ea3f6884e94eeb10e",
+        "ledgerSha256": "7a40ee74060e64fdea4ab51c42d71a180a3e95eeafa365f84ea2ac9beaa9e9f7",
+        "fills": 1797486,
+        "funding": 850754
+      },
+      {
+        "from": "2025-10-17T00:00:00.000Z",
+        "sha256": "ba1f61ada1cc8805615e20ace518fe232105c7f2812f4cdb938dc397114d1572",
+        "ledgerSha256": "995cf44a6ff7360f12ab2dc82de532b1602925a4423babf33d29519667fdd419",
+        "fills": 2269354,
+        "funding": 843803
+      },
+      {
+        "from": "2025-10-18T00:00:00.000Z",
+        "sha256": "3cadd3cc7279037be3d0c530598e3e9d693c90fb18a081717c0b8138c9db8217",
+        "ledgerSha256": "53153ecb2fd2e2f5a7959fedab57ceb32d0dbfa3e0ac96308dfcff28aef60ae7",
+        "fills": 736464,
+        "funding": 880208
+      },
+      {
+        "from": "2025-10-19T00:00:00.000Z",
+        "sha256": "4a0f108e8fcb8273ec31952b06e83218169c2896ecb4e20ae7db18f27dc03210",
+        "ledgerSha256": "7bdfcbe28cb19dd68affab40688f2d96db4981c75b830133d5a0c3816b4a1b36",
+        "fills": 1079944,
+        "funding": 907639
+      },
+      {
+        "from": "2025-10-20T00:00:00.000Z",
+        "sha256": "40dfc73b378d8eb1e79239d8ce8e00b2ca26adc864034f939c452bb82ad29440",
+        "ledgerSha256": "b364b93508e197a51cd7959b034e5fe54085c7d928383b185e78a586ae225697",
+        "fills": 1436580,
+        "funding": 907747
+      },
+      {
+        "from": "2025-10-21T00:00:00.000Z",
+        "sha256": "493fd14fdde74bd1ccfd85d805ade0ed8e83d62200f802f0a9895e8ff287122c",
+        "ledgerSha256": "ce5a4cbf3d502e8eee4ff45e755379bfc29ba1d016d35785c567fefdfc2ce691",
+        "fills": 2385734,
+        "funding": 902598
+      },
+      {
+        "from": "2025-10-22T00:00:00.000Z",
+        "sha256": "29b26b1ed08e2bb37ba3c330087c0b6133f8da92f9acb120927d2bbaea51c80e",
+        "ledgerSha256": "6ac0ca04baf7fe75b076adc2820a8ca3bf59fd544fd86d40cf0c9327fbd4d985",
+        "fills": 1859104,
+        "funding": 918325
+      },
+      {
+        "from": "2025-10-23T00:00:00.000Z",
+        "sha256": "78393d7b1bdaf6a8bb1b319469fa042a7f955fde7ae9823d3893beee7790841a",
+        "ledgerSha256": "ae8d248d74ff8a718078c6317d01cbebafc3e94b55281455e98d61c79085770d",
+        "fills": 1447908,
+        "funding": 935088
+      },
+      {
+        "from": "2025-10-24T00:00:00.000Z",
+        "sha256": "50a58f49d6f7d2730790ae3bc17789a2cc8def16681073ad0f71a275cc4e2703",
+        "ledgerSha256": "04529d0eb45a66fc42c1932cd48635c818ff4c1531f1248a3ad7d79cd77280de",
+        "fills": 1367804,
+        "funding": 955701
+      },
+      {
+        "from": "2025-10-25T00:00:00.000Z",
+        "sha256": "cf66d7495acdd32bd408344004c74546552dc94d9053c2ebc2ddd78f84af807b",
+        "ledgerSha256": "fade5defa3e9cb0bde29112c9d70d77ec68c4c1b63b87763d88ea02734e96660",
+        "fills": 610946,
+        "funding": 988108
+      },
+      {
+        "from": "2025-10-26T00:00:00.000Z",
+        "sha256": "d86fc8e89a2abd0eea50721b39ddc80f8e543922d6a90bab550c44b3bc3a34cb",
+        "ledgerSha256": "52d510ed5fb24d694d1f730939b1c4ddc6cb00397daaea59b7e8a4aa0f96d8bd",
+        "fills": 1010308,
+        "funding": 998458
+      },
+      {
+        "from": "2025-10-27T00:00:00.000Z",
+        "sha256": "01f2738397587de6c87b1e6bdc0ad744572f907efdac36e1b1911c6fa77f7670",
+        "ledgerSha256": "fb50645aabec1911bd32c1ee3b8e6a90645395619d19e9b7dcf93869d49013c8",
+        "fills": 1371748,
+        "funding": 1001199
+      }
+    ]
+  }
+}

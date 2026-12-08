@@ -1,0 +1,16 @@
+{
+  "name": "@exposure/workers",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "node --import tsx --test src/*.test.ts"
+  },
+  "dependencies": {
+    "@exposure/core": "workspace:*",
+    "@exposure/db": "workspace:*",
+    "@exposure/analytics": "workspace:*",
+    "@exposure/adapters": "workspace:*",
+    "@exposure/lake": "workspace:*"
+  }
+}

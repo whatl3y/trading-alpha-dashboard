@@ -1,0 +1,467 @@
+{
+  "scope": "Internal chain observations at individual cuts. Independent index/event reconstruction and display rights pending. Census counts refer to open positions only unless explicitly labeled.",
+  "observedOn": "2026-12-07",
+  "officialSources": {
+    "currentEvm": "5891b295a41bc3d2b383882708d2f52f4eed006e",
+    "historicalEvm": "f1c0125dd385028f05b357eb259a018c21855478",
+    "solana": "15bedeb8be949184e248bd502a2d46b154176e0b",
+    "solanaFullIdlSha256": "f7332a8bf9c412a768057b6769b1311832b21df4256fcb68ccad7154736c074f",
+    "localAbiDigests": {
+      "gmx-abi.json": "8a11b8ee2baee9124ec0c363dd13e862d95624aa86f1262ad3efb7ec96502516",
+      "gmx-abi-june.json": "220de332f56bfd70cceb48442d172aae3e1cf37f750372363d93f2f414175e6e",
+      "gmx-mark-abi.json": "960695c09292e94d66f88d8c4b89432c74bc3e43af0dbfc61bcd6b934444d160"
+    }
+  },
+  "censuses": [
+    {
+      "deployment": "gmx:v2:arbitrum",
+      "height": "531198936",
+      "hash": "0xc64f10300ce5ff621411eaf8a0968b202d19faee78d9698760c9d369152141b2",
+      "observedAt": "2026-12-07T19:20:21.000Z",
+      "revision": "5891b295a41bc3d2b383882708d2f52f4eed006e",
+      "sourceAccounts": 2517,
+      "emptyAccounts": 0,
+      "provider": "Alchemy",
+      "wallets": 1371,
+      "markets": 135,
+      "long": 1476,
+      "short": 1041,
+      "transcript": {
+        "sha256": "82d6ad0e206c8476ef1ad48d8d3267768abd62d5d54e03524cb608c15907602b",
+        "bytes": 3873919
+      },
+      "normalized": {
+        "sha256": "7ca8a2f8686c8fa11460bd2de730ac94122ea474b6b677b37881a10765839210",
+        "bytes": 944057
+      }
+    },
+    {
+      "deployment": "gmx:v2:avalanche",
+      "height": "102506140",
+      "hash": "0x54eec03997817d747380cc918b8a5190e581e3b5af4a581914c99c59956853d8",
+      "observedAt": "2026-12-07T19:35:56.000Z",
+      "revision": "5891b295a41bc3d2b383882708d2f52f4eed006e",
+      "sourceAccounts": 143,
+      "emptyAccounts": 0,
+      "provider": "Alchemy",
+      "wallets": 86,
+      "markets": 16,
+      "long": 70,
+      "short": 73,
+      "transcript": {
+        "sha256": "f282e99bb50370939fc04b23c5fbfacebd1663f3718b55325fe24e1ab974b53e",
+        "bytes": 224515
+      },
+      "normalized": {
+        "sha256": "4d37fb9f00e72aed6b9f087c808a347ca861a648868af31f25b3e722e326dbab",
+        "bytes": 53959
+      },
+      "secondRpc": {
+        "provider": "Avalanche public C-chain RPC",
+        "normalizedDigestMatched": true,
+        "transcript": {
+          "sha256": "173cec4fb0c1de7e84cdd78354da734d686b4f295835500dc718d90b5b1625c8",
+          "bytes": 226722
+        }
+      }
+    },
+    {
+      "deployment": "gmx:v2:megaeth",
+      "height": "33873331",
+      "hash": "0x8fd8a7cbaf1ebd713af14da811fd7409d52c89895660166d6a3154f67412edfa",
+      "observedAt": "2026-12-07T19:05:42.000Z",
+      "revision": "5891b295a41bc3d2b383882708d2f52f4eed006e",
+      "sourceAccounts": 15,
+      "emptyAccounts": 0,
+      "provider": "MegaETH public RPC",
+      "wallets": 8,
+      "markets": 4,
+      "long": 6,
+      "short": 9,
+      "transcript": {
+        "sha256": "5d81ebedee05dd65493fe0659e6b73e1e2028a6f449f5fea2d8dfb8ad20bc9f3",
+        "bytes": 30919
+      },
+      "normalized": {
+        "sha256": "2c0a0e9dcada413ce2ece9656e95703d6b57a63f8d3b37cd4fd6d63318027653",
+        "bytes": 6006
+      }
+    },
+    {
+      "deployment": "gmx:solana",
+      "height": "478707131",
+      "hash": "6drZ6SZh1Vi8b3LZV8ohWKeWS3LZfw31Hj11Q8Kea8bE",
+      "observedAt": "2026-12-07T19:35:40.000Z",
+      "revision": "15bedeb8be949184e248bd502a2d46b154176e0b",
+      "sourceAccounts": 59100,
+      "emptyAccounts": 51922,
+      "provider": "Alchemy",
+      "wallets": 4091,
+      "markets": 94,
+      "long": 3536,
+      "short": 3642,
+      "transcript": {
+        "sha256": "7c91464d4a15485f9bdad3d219d5656f4b3f8ebe03853878bbb89e940988503e",
+        "bytes": 67253515
+      },
+      "normalized": {
+        "sha256": "c206a0649a34d295d6e4b74a28eb76d3fe2e97c1ab21e3a83379f94e20458971",
+        "bytes": 2494441
+      }
+    }
+  ],
+  "hourlyCuts": [
+    {
+      "deployment": "gmx:v2:arbitrum",
+      "asset": "ETH",
+      "cut": "2026-12-07T19:00:00.000Z",
+      "before": {
+        "number": "0x1fa96288",
+        "hash": "0x2cc2ad96a3a2217d9604fca835749533ebce72e49eada4fa7bdb23d940a34258",
+        "timestamp": "0x6b17022f"
+      },
+      "after": {
+        "number": "0x1fa96289",
+        "hash": "0x23a8c438543ab1312c35b6f62f769a31c29f3658f9ba525f2a8aef5231eebb42",
+        "timestamp": "0x6b170230"
+      },
+      "positionCount": 425,
+      "walletCount": 401,
+      "mark": {
+        "min": "1456446109699432",
+        "max": "1456446109699432",
+        "markUsd": "1456.446109699432",
+        "timestamp": 1796669970,
+        "height": 531194404,
+        "blockHash": "0x72fc3879470aa01c0a67c8d7881ed598f1ba8883555a7ef282b632d7ade52bc2",
+        "logIndex": 7,
+        "tx": "0xf9e47824533d16ba2b8b15f98412ab83b6da76b952266246561d50c2e26aff18",
+        "provider": "0x204CC947Fddd11c90e302db2A5ac3865021D1618"
+      },
+      "transcript": {
+        "sha256": "f330bcf39b1218829c4dd1376e78f58ab589959f5dc70f8656183dbfa9bd337d",
+        "bytes": 4087694
+      },
+      "cutEvidence": {
+        "sha256": "5bad7ce434ed1294fe61682e577d73aef6290a644ab8315b8d29b1ab6534f896",
+        "bytes": 1044
+      }
+    },
+    {
+      "deployment": "gmx:v2:arbitrum",
+      "asset": "BTC",
+      "indexToken": "0x47904963fc8b2340414262125af798b9655e58cd",
+      "decimals": 8,
+      "multiplier": "1",
+      "nativeMarketCount": 3,
+      "cut": "2026-06-26T23:00:00.000Z",
+      "before": {
+        "number": "0x1c78fdf6",
+        "hash": "0x98ebafeda8a566a45a52710db3c680cca51f76af320371b4a5dc18923b62b511",
+        "timestamp": "0x6a3f046f"
+      },
+      "after": {
+        "number": "0x1c78fdf7",
+        "hash": "0x135be985e9bbb443209fd0c2cc2798769f1643702d8250087eb082c730b674bd",
+        "timestamp": "0x6a3f0470"
+      },
+      "positionCount": 841,
+      "walletCount": 811,
+      "snapshotId": "gmx-arbitrum-1782514800-eadc6e2f6d793a51796f",
+      "mark": {
+        "min": "599790034900046650000000000",
+        "max": "599790034900046650000000000",
+        "markUsd": "59979.003490004665",
+        "timestamp": 1782514726,
+        "height": 477691089,
+        "blockHash": "0x0ce961d77d325b33fa3393da9843f6e3fdc7c40fc2b67f30c84d5ec89da589a0",
+        "logIndex": 19,
+        "tx": "0x7ce26052f8809ba3d5b411c75b7f609f1a834ba000b2d59e287421c8b35a12f2",
+        "provider": "0xE1d5a068c5b75E0c7Ea1A9Fe8EA056f9356C6fFD"
+      },
+      "transcript": {
+        "sha256": "be77be171b3de16f5afeee953015f566fec334bc98037e392056064dca423567",
+        "bytes": 4336304
+      },
+      "cutEvidence": {
+        "sha256": "eadc6e2f6d793a51796f99946934f4cba3a5f06ac60b679403e508db0c6f593d",
+        "bytes": 1022
+      }
+    }
+  ],
+  "samplingGaps": [
+    {
+      "deployment": "gmx:v2:avalanche",
+      "cut": "2026-06-26T23:00:00Z",
+      "height": "88881834",
+      "observation": "The fixed-block census returned 193 open positions. Prior-120-second oracle queries yielded no eligible WAVAX or BTC.b mark.",
+      "nativeTranscript": {
+        "sha256": "b139ef2107cd9f9e5adbeb48afc490145bbef009c650e903b160bc759dd83246",
+        "bytes": 520395
+      }
+    }
+  ],
+  "openInterestControls": [
+    {
+      "deployment": "gmx:v2:arbitrum",
+      "height": "477691382",
+      "hash": "0x98ebafeda8a566a45a52710db3c680cca51f76af320371b4a5dc18923b62b511",
+      "positions": 3379,
+      "markets": 136,
+      "buckets": 532,
+      "comparedValues": 1064,
+      "mismatches": [],
+      "censusSha256": "16bc6c848c7d3a6984f464700e945a165bda806649c3e559ed7549cdb3affc35",
+      "transcriptSha256": "b72204aaa10a7ec110b63fb0a9ddf002ab570063aa9006f4e46d836d6742a271"
+    },
+    {
+      "deployment": "gmx:v2:arbitrum",
+      "height": "531198936",
+      "hash": "0xc64f10300ce5ff621411eaf8a0968b202d19faee78d9698760c9d369152141b2",
+      "positions": 2517,
+      "markets": 164,
+      "buckets": 602,
+      "comparedValues": 1204,
+      "mismatches": [],
+      "censusSha256": "7ca8a2f8686c8fa11460bd2de730ac94122ea474b6b677b37881a10765839210",
+      "transcriptSha256": "dc4d593b18eb1ae5114b651b72f27769c68d886b8f9e6590d6ec227936c86da4"
+    },
+    {
+      "deployment": "gmx:v2:avalanche",
+      "height": "102506140",
+      "hash": "0x54eec03997817d747380cc918b8a5190e581e3b5af4a581914c99c59956853d8",
+      "positions": 143,
+      "markets": 20,
+      "buckets": 72,
+      "comparedValues": 144,
+      "mismatches": [],
+      "censusSha256": "4d37fb9f00e72aed6b9f087c808a347ca861a648868af31f25b3e722e326dbab",
+      "transcriptSha256": "b1266305dc0e560c60dd8e8812ac2682f3f9009163e0cccae562300c4b6145f7"
+    },
+    {
+      "deployment": "gmx:v2:megaeth",
+      "height": "33873331",
+      "hash": "0x8fd8a7cbaf1ebd713af14da811fd7409d52c89895660166d6a3154f67412edfa",
+      "positions": 15,
+      "markets": 6,
+      "buckets": 14,
+      "comparedValues": 28,
+      "mismatches": [],
+      "censusSha256": "2c0a0e9dcada413ce2ece9656e95703d6b57a63f8d3b37cd4fd6d63318027653",
+      "transcriptSha256": "6d571ef8622942ab8a2e8609506fee676fd5c559e6e8ff1e60e54f1809dbc2a9"
+    }
+  ],
+  "multiIndexValuation": [
+    {
+      "snapshot": "gmx-marks-arbitrum-1782514800-359923776d8e57b8cd66",
+      "published": true,
+      "deployment": "gmx:v2:arbitrum",
+      "height": "477691382",
+      "hour": "2026-06-26T23:00:00.000Z",
+      "pricedMarkets": 9,
+      "pricedIndices": 4,
+      "totalPositions": 3379,
+      "valuedPositions": 1635,
+      "wallets": 1387,
+      "assets": [
+        "BTC",
+        "ETH",
+        "LINK",
+        "LTC"
+      ],
+      "missingMarkets": 112,
+      "unknownIndices": [
+        "0xeea41cea2204d1156de1bdf2cf4ab6184d17f90b",
+        "0xe6172eecbb07f197f52bb73d74daa0e19c31c4db",
+        "0xc48d782c5c54157d37d2fa4e6ba27e8cf57da956",
+        "0x620ac65be29066bb9d1e92c65b35b9fd321fb963",
+        "0x5db4692926c8ceebf6da0995358bbc438f3fd80c",
+        "0xf01d2aa2f3f903a93d57c4bf672c8096de485fa7",
+        "0xe41902f9ad379a8cc34a34efa00f5c3ee5112bc8",
+        "0x7f2a3967bd0999a860e13ab8dc34af98675cc208",
+        "0x8cbd0d5d81e7957123e6d8ffae657a40bdc5691b",
+        "0x6eabbaa3278556dc5b19c034dc26c0eab60d65b5",
+        "0xe7304e9f4ca383bd6312a5179cdc7b40b96a6f5a",
+        "0xb96e60ca3a7677b29f1e10dd109e952b275038be",
+        "0x9c5c4b9ba1feba72186f50d8ae7c58b1d7f0b12f",
+        "0x426fe015a5f4e6ad4e6497ad79265d07ea9f121e",
+        "0x9759c297fb6c91e252c7292ceca30a509558e5de",
+        "0x84d523493aac127025ac770981a54c9601326a41",
+        "0xa8ffb545d5cbf1f44e3eba123d60372cd267d73c",
+        "0x13983f27ce9365055a6a553233c49fe28e70103e",
+        "0x7624ccccc59361d583f28bec40d37e7771d2ef5d",
+        "0x4b9a2b862e1a30e6e844c991d31dc6387c9d65d5"
+      ],
+      "transcript": "4e5466ff016e11512d933e2c4f5cdd4a43661118000f945834c30846190304cc",
+      "census": "16bc6c848c7d3a6984f464700e945a165bda806649c3e559ed7549cdb3affc35",
+      "evidence": "c3c9033882a2ba68ab9c469f1d026655d484f2b8eabd560ff53ba3fc5f7e7460"
+    },
+    {
+      "snapshot": "gmx-marks-arbitrum-1796673600-35c7b3f8cc2904a5219d",
+      "published": true,
+      "deployment": "gmx:v2:arbitrum",
+      "height": "531207269",
+      "hour": "2026-12-07T20:00:00.000Z",
+      "pricedMarkets": 48,
+      "pricedIndices": 23,
+      "totalPositions": 2520,
+      "valuedPositions": 1757,
+      "wallets": 1198,
+      "assets": [
+        "AAVE",
+        "ADA",
+        "ALGO",
+        "ARB",
+        "AVAX",
+        "BNB",
+        "BTC",
+        "DOGE",
+        "ENA",
+        "ETH",
+        "HYPE",
+        "LINK",
+        "NEAR",
+        "PEPE",
+        "PUMP",
+        "SOL",
+        "SUI",
+        "UNI",
+        "VVV",
+        "XMR",
+        "XRP",
+        "ZEC",
+        "ZORA"
+      ],
+      "missingMarkets": 87,
+      "unknownIndices": [
+        "0xde4a2957bc56508b702685d41d98356235b62da6",
+        "0xf0eb92b98c992d184d3d01227e935235fb46c29f",
+        "0xdc7331555ec6d5c8bc1513b8a0127b9e9a44924d",
+        "0x928760f117b0b741568f4b59153561076374a35c"
+      ],
+      "transcript": "9cadb789a903b5ece3ca8b1315af8f2bf3d162bceaedc8e187833f695ab16334",
+      "census": "21c2cdf0770112eb917feed07072f66f8a66d03ccb7e902bd9650caba4981df3",
+      "evidence": "27fbcbbc1089ce0e815b53d443c61c9b307ea18bcde18ba61e5e12842d684d95"
+    },
+    {
+      "snapshot": null,
+      "published": false,
+      "deployment": "gmx:v2:avalanche",
+      "height": "88881834",
+      "hour": "2026-06-26T23:00:00.000Z",
+      "pricedMarkets": 0,
+      "pricedIndices": 0,
+      "totalPositions": 193,
+      "valuedPositions": 0,
+      "wallets": 0,
+      "assets": [],
+      "missingMarkets": 16,
+      "unknownIndices": [],
+      "transcript": "b51beac3ae2ed3dc5aec6ea31bbfd83c3ebe9945d7c53b0c9157ca2cf57018cb",
+      "census": "6a27326356cad51fb1f4283e4ee287c261d23827185370990658306df19eb4bc",
+      "evidence": "b14fdcbb63b37514b854831b03c3330a64048188e59ac92c8a405f5801e1a608"
+    },
+    {
+      "snapshot": null,
+      "published": false,
+      "deployment": "gmx:v2:avalanche",
+      "height": "102507505",
+      "hour": "2026-12-07T20:00:00.000Z",
+      "pricedMarkets": 0,
+      "pricedIndices": 0,
+      "totalPositions": 143,
+      "valuedPositions": 0,
+      "wallets": 0,
+      "assets": [],
+      "missingMarkets": 16,
+      "unknownIndices": [],
+      "transcript": "6e41c5f1833c34c31d36e29fb92405c8d1497bedc2a83a8a8fd0fcbf60502111",
+      "census": "7c44dea3e135eceef4aeef551a5529f67137aabf40edfbf62ce24efe9a5f2fbc",
+      "evidence": "30062fdf9ee325102dc65e3a8e78e5e29ccb67facd35d59a28d49b8f39519b74"
+    },
+    {
+      "snapshot": null,
+      "published": false,
+      "deployment": "gmx:v2:megaeth",
+      "height": "33869388",
+      "hour": "2026-12-07T18:00:00.000Z",
+      "pricedMarkets": 0,
+      "pricedIndices": 0,
+      "totalPositions": 15,
+      "valuedPositions": 0,
+      "wallets": 0,
+      "assets": [],
+      "missingMarkets": 4,
+      "unknownIndices": [],
+      "transcript": "ed259ce089666ec282a3f2c754d47d1b0b666b6f60a2f624780fcc0d615ffbf9",
+      "census": "a41267b4b6e8f5de6d444c1db74fb0d8dc0c0c669b19d5a52f84f4abbca8e735",
+      "evidence": "5ead9b91029836a7d51c5b6693b0627b59e95c10c795500b4cd7023dfb58c606"
+    }
+  ],
+  "hourlyExecutionLedgers": [
+    {
+      "network": "arbitrum",
+      "from": "2026-12-07T19:00:00.000Z",
+      "until": "2026-12-07T20:00:00.000Z",
+      "opening": {
+        "block": 531194504,
+        "hash": "0x2cc2ad96a3a2217d9604fca835749533ebce72e49eada4fa7bdb23d940a34258",
+        "positions": 2508
+      },
+      "closing": {
+        "block": 531207269,
+        "hash": "0x29ac4885c41277fbba4aa657f9a6eec3262cab73e3d4b2767c7f3cabfcbbda50",
+        "positions": 2520,
+        "censusSha256": "21c2cdf0770112eb917feed07072f66f8a66d03ccb7e902bd9650caba4981df3"
+      },
+      "changes": 177,
+      "decreases": 87,
+      "activeWallets": 60,
+      "feeEvents": 177,
+      "changesWithoutFeeEvent": 0,
+      "exceptionalTransactions": 0,
+      "reportedBasePnlUsd": "-4513.405932673530959784500015301908",
+      "qualifiedNetProfitUsd": null,
+      "transcript": "70dfcbd35f89f48687c4a4b5c611150b8a76735298bc44c10957dfeee79f2e14",
+      "ledger": "78d8da8e71b80418ab601b8480c3fd87fa02f82871d29cc39a786971844c2f45",
+      "publication": {
+        "snapshot": "gmx-ledger-9cb969073d6aaaa7b7be59999aa26fed9ec0c4ed02345bc18c61932a97d2d12f",
+        "parent": "gmx-marks-arbitrum-1796673600-35c7b3f8cc2904a5219d",
+        "from": "2026-12-07T19:00:00.000Z",
+        "until": "2026-12-07T20:00:00.000Z",
+        "deployment": "gmx:v2:arbitrum",
+        "ledger": "78d8da8e71b80418ab601b8480c3fd87fa02f82871d29cc39a786971844c2f45",
+        "traderCount": 48,
+        "events": 114,
+        "exampleWallet": "0x4f801d855224bc8e99648278934ef3814bbc4ddc",
+        "published": true
+      }
+    },
+    {
+      "network": "avalanche",
+      "from": "2026-12-07T19:00:00.000Z",
+      "until": "2026-12-07T20:00:00.000Z",
+      "opening": {
+        "block": 102503920,
+        "hash": "0x50deb52534dd99ca30a070e7f8c0cc5265b28966d91af6fd1b5dd9397cffdc03",
+        "positions": 142
+      },
+      "closing": {
+        "block": 102507505,
+        "hash": "0x71c10220e7a2b03a5f01a7f8c566e3ee088ffb038a94ff505f7073e82a833a4f",
+        "positions": 143,
+        "censusSha256": "7c44dea3e135eceef4aeef551a5529f67137aabf40edfbf62ce24efe9a5f2fbc"
+      },
+      "changes": 3,
+      "decreases": 1,
+      "activeWallets": 3,
+      "feeEvents": 3,
+      "changesWithoutFeeEvent": 0,
+      "exceptionalTransactions": 0,
+      "reportedBasePnlUsd": "-0.08716832012641696647",
+      "qualifiedNetProfitUsd": null,
+      "transcript": "8dabd4039f74625fb387d7c45dc303929aea306e43f1ebe2f1c40fd28b38e859",
+      "ledger": "7246db9a33372115fca4c986ca6e7db70fb0870b19ab59ca639f99a03fc233ae"
+    }
+  ]
+}

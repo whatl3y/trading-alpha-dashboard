@@ -1,0 +1,21 @@
+{
+  "name": "@exposure/api",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch --import tsx src/server.ts",
+    "start": "node --import tsx src/server.ts",
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "node --import tsx --test src/*.test.ts"
+  },
+  "dependencies": {
+    "@exposure/analytics": "workspace:*",
+    "@exposure/core": "workspace:*",
+    "@exposure/db": "workspace:*",
+    "fastify": "^5.6.1",
+    "@exposure/lake": "workspace:*",
+    "@fastify/static": "^9.0.0"
+  }
+}

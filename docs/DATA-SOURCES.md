@@ -1,5 +1,8 @@
 # Exchange data and coverage research
 
+
+Executable source qualification and measured gaps are tracked in the [build status](BUILD-STATUS.md), [archive inventory](../packages/adapters/ARCHIVE-INVENTORY.md) and [source decisions](SOURCE-RIGHTS.md). The December 7 build uses archives and chain nodes.
+
 Research checked December 2, 2026, and amended December 7, 2026 with the findings recorded in [PLAN.md](PLAN.md), Appendix A. The product covers perpetual futures trading accounts. A venue can run several independent deployments. Keep a registry keyed by venue, network, protocol version and, where applicable, DEX or contract deployment. An archive day, a market open interest (OI) observation and a verified wallet position each prove different things.
 
 ## Evidence from public reads

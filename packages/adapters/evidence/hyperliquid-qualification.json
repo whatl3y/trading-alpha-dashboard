@@ -1,0 +1,74 @@
+{
+  "fundingProbe": {
+    "version": 1,
+    "command": "probe",
+    "observedAt": "2026-12-07T18:53:18.834Z",
+    "dataset": "hyperliquid/funding_payments",
+    "cut": "2025-09-27T10:00:00.000Z",
+    "evidence": {
+      "sha256": "6c5af9493a5e2ef330ad1d6e5ad5696afb2ba3669221ce56d724537bba9fdb32",
+      "bytes": 8864362,
+      "origin": "https://aws-public-blockchain.s3.amazonaws.com/v1.1/hyperliquid/parquet/funding_payments/date=2025-09-27/10.parquet",
+      "key": "v1.1/hyperliquid/parquet/funding_payments/date=2025-09-27/10.parquet",
+      "etag": "\"32dcd338877ace4d1d597870fb3daf3f\"",
+      "object": "objects/6c5af9493a5e2ef330ad1d6e5ad5696afb2ba3669221ce56d724537bba9fdb32.parquet"
+    },
+    "qualification": "funding-rows-only",
+    "coverage": "unverified",
+    "valuation": "base-units",
+    "funding": {
+      "rowCount": 211086,
+      "blockNumber": "744240302",
+      "blockTime": "2025-09-27T10:00:00.021Z",
+      "distinctHeights": 1,
+      "distinctTimes": 1,
+      "marketCount": 178,
+      "accountCount": 72728,
+      "duplicateKeys": 0,
+      "invalidRows": 0,
+      "market": "ETH",
+      "positions": 16096,
+      "longs": 9860,
+      "shorts": 6236,
+      "longBaseUnits": "347457.1320000000",
+      "shortBaseUnits": "347457.1320000000"
+    }
+  },
+  "fundingGapScan": {
+    "version": 1,
+    "command": "scan",
+    "observedAt": "2026-12-07T18:53:22.800Z",
+    "dataset": "hyperliquid/funding_payments",
+    "scope": "object presence and footer row counts",
+    "hours": [
+      {
+        "cut": "2026-11-28T07:00:00.000Z",
+        "key": "v1.1/hyperliquid/parquet/funding_payments/date=2026-11-28/07.parquet",
+        "rows": "382027",
+        "state": "present",
+        "etag": "\"34fdc8599fa6f04e19ddcb915f5c8a47\""
+      },
+      {
+        "cut": "2026-11-28T08:00:00.000Z",
+        "key": "v1.1/hyperliquid/parquet/funding_payments/date=2026-11-28/08.parquet",
+        "rows": null,
+        "state": "missing",
+        "etag": null
+      },
+      {
+        "cut": "2026-11-28T09:00:00.000Z",
+        "key": "v1.1/hyperliquid/parquet/funding_payments/date=2026-11-28/09.parquet",
+        "rows": "0",
+        "state": "empty",
+        "etag": "\"769677537b4139f55fa4d05f174b4f12\""
+      },
+      {
+        "cut": "2026-11-28T10:00:00.000Z",
+        "key": "v1.1/hyperliquid/parquet/funding_payments/date=2026-11-28/10.parquet",
+        "rows": "382895",
+        "state": "present",
+        "etag": "\"1c4498317082f496aed87f52a2b063a9\""
+      }
+    ]
+  }
+}

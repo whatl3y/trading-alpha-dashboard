@@ -1,0 +1,40 @@
+name: trading-alpha-dashboard
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: exposure
+      POSTGRES_PASSWORD: exposure_local
+      POSTGRES_DB: exposure
+    ports:
+      - "127.0.0.1:5449:5432"
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U exposure -d exposure"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "127.0.0.1:6391:6379"
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+  object-store:
+    profiles: ["lake"]
+    image: chrislusf/seaweedfs:4.56
+    command: ["mini", "-dir=/data", "-bucket=exposure", "-master.telemetry=false", "-webdav=false", "-admin.ui=false"]
+    environment:
+      AWS_ACCESS_KEY_ID: exposure_local
+      AWS_SECRET_ACCESS_KEY: exposure_local_storage
+    ports:
+      - "127.0.0.1:9049:8333"
+    volumes:
+      - object-data:/data
+volumes:
+  postgres-data:
+  object-data:

@@ -1,0 +1,414 @@
+{
+  "checkedOn": "2026-12-07",
+  "genesisContinuation": {
+    "core": {
+      "daysWithCheckedHours": 816,
+      "emptyDaysCarried": 0,
+      "eligibleMarketHours": 19179,
+      "executions": 3791349,
+      "checkpointSetSha256": "ea86af8526d42bfd1bffc11ce497ec432e2738f79c93e40648104c1380b6601b",
+      "assets": [
+        {
+          "asset": "1000PEPE",
+          "lastClosingCheckpoint": "952857ee8a703554c1b6f79e42357603653569ceec13fee8ea18f8183d0eadcc",
+          "lastCompletedDate": "2025-02-24",
+          "blockedDate": "2025-02-25",
+          "reason": "Day-end OI did not reconcile. No checkpoint may advance: {\"asOf\":\"2025-02-26T00:00:00.000Z\",\"reason\":\"Gross OI mismatch\",\"replayGrossBase\":\"4670630\",\"archivedGrossBase\":\"4669466.0\"}"
+        },
+        {
+          "asset": "AVAX",
+          "lastClosingCheckpoint": "cebc3753268655ad06149c5695579ad179ba2fa70d3db6bba6c3c840a562bc76",
+          "lastCompletedDate": "2025-06-17",
+          "blockedDate": "2025-06-18",
+          "reason": "Day-end OI did not reconcile. No checkpoint may advance: {\"asOf\":\"2025-06-19T00:00:00.000Z\",\"reason\":\"Gross OI mismatch\",\"replayGrossBase\":\"25709.86\",\"archivedGrossBase\":\"25710.0\"}"
+        },
+        {
+          "asset": "BTC",
+          "lastClosingCheckpoint": "4e5534836f7f9f13b06b6c10446e10701c45b9d2133db7ce3974fbd364136295",
+          "lastCompletedDate": "2025-03-02",
+          "blockedDate": "2025-03-03",
+          "reason": "Day-end OI did not reconcile. No checkpoint may advance: {\"asOf\":\"2025-03-04T00:00:00.000Z\",\"reason\":\"Gross OI mismatch\",\"replayGrossBase\":\"14.66262\",\"archivedGrossBase\":\"14.6641\"}"
+        },
+        {
+          "asset": "DOGE",
+          "lastClosingCheckpoint": "19739a6450f8aedfee7aa9f4d3e61e5967b2b192a067635bed8c98e7611da3df",
+          "lastCompletedDate": "2025-02-04",
+          "blockedDate": "2025-02-05",
+          "reason": "Day-end OI did not reconcile. No checkpoint may advance: {\"asOf\":\"2025-02-06T00:00:00.000Z\",\"reason\":\"Gross OI mismatch\",\"replayGrossBase\":\"517444\",\"archivedGrossBase\":\"517452.0\"}"
+        },
+        {
+          "asset": "DOT",
+          "lastClosingCheckpoint": "6119996ac5ad3bc493f757b28f164cfeb55a4c436139dbc1c6378711536dffd9",
+          "lastCompletedDate": "2025-04-26",
+          "blockedDate": "2025-04-27",
+          "reason": "Day-end OI did not reconcile. No checkpoint may advance: {\"asOf\":\"2025-04-28T00:00:00.000Z\",\"reason\":\"Gross OI mismatch\",\"replayGrossBase\":\"56720.6\",\"archivedGrossBase\":\"56721.0\"}"
+        },
+        {
+          "asset": "ETH",
+          "lastClosingCheckpoint": "8e894bde281f939da80176015630685ebe371352e22373cbcb9be473140873b3",
+          "lastCompletedDate": "2025-03-14",
+          "blockedDate": "2025-03-15",
+          "reason": "Day-end OI did not reconcile. No checkpoint may advance: {\"asOf\":\"2025-03-16T00:00:00.000Z\",\"reason\":\"Gross OI mismatch\",\"replayGrossBase\":\"3018.1284\",\"archivedGrossBase\":\"3018.1302\"}"
+        },
+        {
+          "asset": "GRAM",
+          "lastClosingCheckpoint": "c4be96b6524ab8a6d1baa8cc68759f4f0c57d82040938cae38d3f6cea22ab28c",
+          "lastCompletedDate": "2025-02-16",
+          "blockedDate": "2025-02-17",
+          "reason": "Day-end OI did not reconcile. No checkpoint may advance: {\"asOf\":\"2025-02-18T00:00:00.000Z\",\"reason\":\"Gross OI mismatch\",\"replayGrossBase\":\"1259.6\",\"archivedGrossBase\":\"1260.0\"}"
+        },
+        {
+          "asset": "LINK",
+          "lastClosingCheckpoint": "580a0013b42a4d42afbad74d6ec08be003f2de3179dc1f81a34fce641e4dafe9",
+          "lastCompletedDate": "2025-03-21",
+          "blockedDate": "2025-03-22",
+          "reason": "Day-end OI did not reconcile. No checkpoint may advance: {\"asOf\":\"2025-03-23T00:00:00.000Z\",\"reason\":\"Gross OI mismatch\",\"replayGrossBase\":\"1698.6\",\"archivedGrossBase\":\"1698.2\"}"
+        },
+        {
+          "asset": "NEAR",
+          "lastClosingCheckpoint": "187abcb7aac5b8bfcccfb1c2808cfea7e48a5639ec2fc68cdeaf0d15ff632992",
+          "lastCompletedDate": "2025-03-07",
+          "blockedDate": "2025-03-08",
+          "reason": "Day-end OI did not reconcile. No checkpoint may advance: {\"asOf\":\"2025-03-09T00:00:00.000Z\",\"reason\":\"Gross OI mismatch\",\"replayGrossBase\":\"1180.2\",\"archivedGrossBase\":\"1180.8\"}"
+        },
+        {
+          "asset": "POL",
+          "lastClosingCheckpoint": null,
+          "lastCompletedDate": null,
+          "blockedDate": "2025-01-20",
+          "reason": "Missing opening checkpoint for core POL 2025-01-20. Replay the preceding days."
+        },
+        {
+          "asset": "SOL",
+          "lastClosingCheckpoint": "929904e020668d164e9b06493e5f4cf9a0afb471bcfaae118b7ab0ca3815e877",
+          "lastCompletedDate": "2025-03-19",
+          "blockedDate": "2025-03-20",
+          "reason": "Day-end OI did not reconcile. No checkpoint may advance: {\"asOf\":\"2025-03-21T00:00:00.000Z\",\"reason\":\"Gross OI mismatch\",\"replayGrossBase\":\"7808.844\",\"archivedGrossBase\":\"7808.846\"}"
+        },
+        {
+          "asset": "TAO",
+          "lastClosingCheckpoint": "bea42d72382c810f46d2539e3553313fe7f0709973a838b813b297549548ed0a",
+          "lastCompletedDate": "2025-03-05",
+          "blockedDate": "2025-03-06",
+          "reason": "Day-end OI did not reconcile. No checkpoint may advance: {\"asOf\":\"2025-03-07T00:00:00.000Z\",\"reason\":\"Gross OI mismatch\",\"replayGrossBase\":\"30.4\",\"archivedGrossBase\":\"30.412\"}"
+        },
+        {
+          "asset": "WIF",
+          "lastClosingCheckpoint": "1d4fd01d3b2f8954d36dee103b04b5c7e5b6724bf5712c25f33525bf2555bcb8",
+          "lastCompletedDate": "2025-02-12",
+          "blockedDate": "2025-02-13",
+          "reason": "Day-end OI did not reconcile. No checkpoint may advance: {\"asOf\":\"2025-02-14T00:00:00.000Z\",\"reason\":\"Gross OI mismatch\",\"replayGrossBase\":\"75650.2\",\"archivedGrossBase\":\"75652.6\"}"
+        },
+        {
+          "asset": "WLD",
+          "lastClosingCheckpoint": "c2a8d5a8296766943f43fa2b6550eb4d3b126a968542d04baab4bcaa70653942",
+          "lastCompletedDate": "2025-05-10",
+          "blockedDate": "2025-05-11",
+          "reason": "Day-end OI did not reconcile. No checkpoint may advance: {\"asOf\":\"2025-05-12T00:00:00.000Z\",\"reason\":\"Gross OI mismatch\",\"replayGrossBase\":\"449047.8\",\"archivedGrossBase\":\"449021.4\"}"
+        },
+        {
+          "asset": "XRP",
+          "lastClosingCheckpoint": "6402bac8dc3cbceeb31aaa62d605e0521ef64f2413b847a53d5a9997ba8c02cc",
+          "lastCompletedDate": "2025-03-07",
+          "blockedDate": "2025-03-08",
+          "reason": "Day-end OI did not reconcile. No checkpoint may advance: {\"asOf\":\"2025-03-09T00:00:00.000Z\",\"reason\":\"Gross OI mismatch\",\"replayGrossBase\":\"34046\",\"archivedGrossBase\":\"34050.0\"}"
+        }
+      ]
+    },
+    "robinhood": {
+      "daysWithCheckedHours": 256,
+      "emptyDaysCarried": 0,
+      "eligibleMarketHours": 6065,
+      "executions": 5131831,
+      "checkpointSetSha256": "8fbe92efcc4633043711742d991b3225b2d55d557bb9afa80a7cb82d454741d0",
+      "assets": [
+        {
+          "asset": "BTC",
+          "lastClosingCheckpoint": "cc73a8a6f42c6c205959c4d06f6e28d608a1cc747be45d0bba26c54316b1e422",
+          "lastCompletedDate": "2026-08-23",
+          "blockedDate": "2026-08-24",
+          "reason": "Day-end OI did not reconcile. No checkpoint may advance: {\"asOf\":\"2026-08-25T00:00:00.000Z\",\"reason\":\"Gross OI mismatch\",\"replayGrossBase\":\"306.47848\",\"archivedGrossBase\":\"306.49276\"}"
+        },
+        {
+          "asset": "ETH",
+          "lastClosingCheckpoint": "64cdebbb3a9ef4aae08cc4237d0bbbc47fccf85a7e05b2be3804ddf339e66029",
+          "lastCompletedDate": "2026-09-04",
+          "blockedDate": "2026-09-05",
+          "reason": "Day-end OI did not reconcile. No checkpoint may advance: {\"asOf\":\"2026-09-06T00:00:00.000Z\",\"reason\":\"Gross OI mismatch\",\"replayGrossBase\":\"11534.516\",\"archivedGrossBase\":\"11532.376\"}"
+        },
+        {
+          "asset": "HYPE",
+          "lastClosingCheckpoint": "6f36af8664907e2f1d69f053d0a3d91e0dd878c81031e4cedd82afdb6ecd160b",
+          "lastCompletedDate": "2026-08-13",
+          "blockedDate": "2026-08-14",
+          "reason": "Day-end OI did not reconcile. No checkpoint may advance: {\"asOf\":\"2026-08-15T00:00:00.000Z\",\"reason\":\"Gross OI mismatch\",\"replayGrossBase\":\"33841.082\",\"archivedGrossBase\":\"33841.176\"}"
+        },
+        {
+          "asset": "SOL",
+          "lastClosingCheckpoint": "24023a63c112a4b1db06e848471b76be8363163d72e479d0c29b3aab6fff1e60",
+          "lastCompletedDate": "2026-09-22",
+          "blockedDate": "2026-09-23",
+          "reason": "Public market index is present; qualify this slot-to-market epoch before resuming"
+        }
+      ]
+    }
+  },
+  "listingDays": {
+    "core": {
+      "daysWithCheckedHours": 70,
+      "emptyDaysCarried": 49,
+      "eligibleMarketHours": 430,
+      "executions": 120870,
+      "checkpointSetSha256": "6d3d7db65590641588a3cafc355a9ad070fd0ddbb57e0e9e8d02b0ba1bead6ba",
+      "coveredSymbols": [
+        "1000NOT",
+        "AI",
+        "AMD",
+        "ANTHROPIC",
+        "ARC",
+        "ASML",
+        "AXS",
+        "AZTEC",
+        "BIO",
+        "BIRB",
+        "BMNR",
+        "BOTZ",
+        "CAP",
+        "CBRS",
+        "CHIP",
+        "CRCL",
+        "CRWV",
+        "CXMT",
+        "DASH",
+        "DIA",
+        "DRAM",
+        "DUSK",
+        "EDGE",
+        "FOGO",
+        "FOLKS",
+        "GEV",
+        "H100",
+        "HANMI",
+        "HYUNDAI",
+        "IBM",
+        "INTC",
+        "IWM",
+        "JTO",
+        "KRCOMP",
+        "LIT",
+        "MAGS",
+        "MRNA",
+        "MSTR",
+        "NOW",
+        "OPENAI",
+        "PIPPIN",
+        "PONS",
+        "QQQ",
+        "RAY",
+        "RIVER",
+        "ROBO",
+        "SAMSUNG",
+        "SHEIN",
+        "SKHY",
+        "SKHYNIX",
+        "SKR",
+        "SNDK",
+        "SPACEX",
+        "SPCX",
+        "SPY",
+        "STABLE",
+        "STABLECOINX",
+        "STRC",
+        "TSM",
+        "UNITREE",
+        "URA",
+        "US10Y",
+        "US500",
+        "WEN",
+        "WHEAT",
+        "WTI",
+        "XCU",
+        "XLM",
+        "XPD",
+        "XPT"
+      ],
+      "newHourlyRevisionsPublishedInThisRun": 416,
+      "exceptions": [
+        {
+          "asset": "STONK",
+          "date": "2026-09-15",
+          "reason": "Public market index is present; qualify this slot-to-market epoch before resuming",
+          "publishedBeforeException": 0
+        },
+        {
+          "asset": "OURA",
+          "date": "2026-09-23",
+          "reason": "Public market index is present; qualify this slot-to-market epoch before resuming",
+          "publishedBeforeException": 0
+        },
+        {
+          "asset": "PRL",
+          "date": "2026-09-29",
+          "reason": "Public market index is present; qualify this slot-to-market epoch before resuming",
+          "publishedBeforeException": 0
+        },
+        {
+          "asset": "DRV",
+          "date": "2026-10-08",
+          "reason": "Public market index is present; qualify this slot-to-market epoch before resuming",
+          "publishedBeforeException": 0
+        },
+        {
+          "asset": "TUR30",
+          "date": "2026-10-21",
+          "reason": "Public market index is present; qualify this slot-to-market epoch before resuming",
+          "publishedBeforeException": 0
+        },
+        {
+          "asset": "XTEN",
+          "date": "2026-10-26",
+          "reason": "Public market index is present; qualify this slot-to-market epoch before resuming",
+          "publishedBeforeException": 0
+        }
+      ]
+    },
+    "robinhood": {
+      "daysWithCheckedHours": 24,
+      "emptyDaysCarried": 44,
+      "eligibleMarketHours": 126,
+      "executions": 13425,
+      "checkpointSetSha256": "e79c424cb70556937b084073f7ebb9da68dd1651dc9c0036e34009001b279fbb",
+      "coveredSymbols": [
+        "AI",
+        "AMC",
+        "ANSEM",
+        "ASTS",
+        "BTC",
+        "CASHCAT",
+        "CLSK",
+        "ETH",
+        "HYPE",
+        "IREN",
+        "LUNR",
+        "OPENAI",
+        "PONS",
+        "QBTS",
+        "RGTI",
+        "SHEIN",
+        "SMCI",
+        "SOFI",
+        "SOL",
+        "TSM",
+        "USELESS",
+        "WULF",
+        "XAG",
+        "XAU"
+      ],
+      "newHourlyRevisionsPublishedInThisRun": 126,
+      "exceptions": [
+        {
+          "asset": "UNI",
+          "date": "2026-10-23",
+          "reason": "Public market index is present; qualify this slot-to-market epoch before resuming",
+          "publishedBeforeException": 0
+        },
+        {
+          "asset": "LINK",
+          "date": "2026-10-23",
+          "reason": "Public market index is present; qualify this slot-to-market epoch before resuming",
+          "publishedBeforeException": 0
+        },
+        {
+          "asset": "AAVE",
+          "date": "2026-10-23",
+          "reason": "Public market index is present; qualify this slot-to-market epoch before resuming",
+          "publishedBeforeException": 0
+        },
+        {
+          "asset": "XMR",
+          "date": "2026-10-23",
+          "reason": "Public market index is present; qualify this slot-to-market epoch before resuming",
+          "publishedBeforeException": 0
+        },
+        {
+          "asset": "TRX",
+          "date": "2026-10-23",
+          "reason": "Public market index is present; qualify this slot-to-market epoch before resuming",
+          "publishedBeforeException": 0
+        },
+        {
+          "asset": "ZRO",
+          "date": "2026-11-03",
+          "reason": "Public market index is present; qualify this slot-to-market epoch before resuming",
+          "publishedBeforeException": 0
+        },
+        {
+          "asset": "MCD",
+          "date": "2026-11-03",
+          "reason": "Public market index is present; qualify this slot-to-market epoch before resuming",
+          "publishedBeforeException": 0
+        },
+        {
+          "asset": "UBER",
+          "date": "2026-11-03",
+          "reason": "Public market index is present; qualify this slot-to-market epoch before resuming",
+          "publishedBeforeException": 0
+        },
+        {
+          "asset": "BMNR",
+          "date": "2026-11-03",
+          "reason": "Public market index is present; qualify this slot-to-market epoch before resuming",
+          "publishedBeforeException": 0
+        },
+        {
+          "asset": "ENA",
+          "date": "2026-11-06",
+          "reason": "Public market index is present; qualify this slot-to-market epoch before resuming",
+          "publishedBeforeException": 0
+        },
+        {
+          "asset": "PUMP",
+          "date": "2026-11-06",
+          "reason": "Public market index is present; qualify this slot-to-market epoch before resuming",
+          "publishedBeforeException": 0
+        },
+        {
+          "asset": "XPL",
+          "date": "2026-11-06",
+          "reason": "Public market index is present; qualify this slot-to-market epoch before resuming",
+          "publishedBeforeException": 0
+        },
+        {
+          "asset": "WLD",
+          "date": "2026-11-06",
+          "reason": "Public market index is present; qualify this slot-to-market epoch before resuming",
+          "publishedBeforeException": 0
+        },
+        {
+          "asset": "ANT",
+          "date": "2026-11-18",
+          "reason": "Public market index is present; qualify this slot-to-market epoch before resuming",
+          "publishedBeforeException": 0
+        },
+        {
+          "asset": "SNDK",
+          "date": "2026-11-20",
+          "reason": "Public market index is present; qualify this slot-to-market epoch before resuming",
+          "publishedBeforeException": 0
+        }
+      ]
+    }
+  },
+  "robinhoodSolFromSettlementListing": {
+    "daysWithCheckedHours": 164,
+    "emptyDaysCarried": 0,
+    "eligibleMarketHours": 3862,
+    "executions": 2653744,
+    "checkpointSetSha256": "af378f1083d0f4e1857ecdce0db147434a514821aec9ecd50d1291eac758160b",
+    "from": "2026-06-26",
+    "through": "2026-12-06",
+    "nextCheckpoint": "0783046d66e5ad9f59a5772b8ea9786e341ce9a4791f38c429b227347dcfcc11",
+    "exceptions": []
+  },
+  "comparisonPolicy": "Genesis and dated-registry runs can cover the same market-hours. Their totals must be reported separately."
+}

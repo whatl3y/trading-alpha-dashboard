@@ -1,0 +1,16 @@
+{
+  "network": "core",
+  "chainId": 1,
+  "contract": "0x3B4D794a66304F130a4Db8F2551B0070dfCf5ca7",
+  "asOf": "2026-12-07T18:00:00.000Z",
+  "block": {
+    "height": "0x1959419",
+    "hash": "0xde2a39bc42f804fd066963e1d792992371c7f3712d4cc070f71e6985c30e25ed",
+    "time": "0x6b16f41f",
+    "successor": "0x4f956474ecbb1f7bac4703813917f76a61f521d4181bd07512d0ab92f9fb11e7"
+  },
+  "candidateCount": 11,
+  "confirmedMasterAccounts": 11,
+  "transcriptSha256": "81a26d9324c7b04bb0241f8d186bcd99c7df685a7d4b018ffd612cb4b7022da2",
+  "sourceRevision": "fa72ab82fa53f567bfd83c9d2f4b5935b865c131"
+}
